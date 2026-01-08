@@ -1,0 +1,33 @@
+.app-container {
+  min-height: 100vh;
+  /* Rasmdaqa ko'kdan binafshaga gradient */
+  background: linear-gradient(180deg, #4458FD 0%, #B429DE 100%);
+  padding: 60px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.title {
+  color: white;
+  font-family: 'Arial Black', sans-serif;
+  font-size: 45px;
+  margin-bottom: 40px;
+  width: 100%;
+  max-width: 930px; /* 3 ta karta kengligiga moslashgan */
+}
+
+.cards-grid {
+  display: grid;
+  /* 3 ta bir xil ustun yaratadi */
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 30px;
+  max-width: 930px;
+}
+
+/* Telefonlar uchun (ekran kichrayganda 1 tadan bo'ladi) */
+@media (max-width: 900px) {
+  .cards-grid {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
